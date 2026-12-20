@@ -1,0 +1,6 @@
+{
+  "name": "Musicians Matchmaker",
+  "description": "SoundCloud-style matchmaking and music discovery application for artists. Swipe on tracks, view regional news with sound clips, and build music profiles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
